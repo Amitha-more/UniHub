@@ -1,0 +1,12 @@
+Building com.example.unihubFrontend for simulator (ios)...
+Running Xcode build...                                          
+ └─Compiling, linking and signing...                      2,631ms
+Xcode build done.                                           14.5s
+Failed to build iOS app
+Lexical or Preprocessor Issue (Xcode): Include of non-modular header inside framework module 'firebase_performance.FLTFirebasePerformancePlugin': '/Users/apple/AndroidStudioProjects/unihub_frontend/ios/Pods/Headers/Public/Firebase/Firebase.h'
+/Users/apple/.pub-cache/hosted/pub.dev/firebase_performance-0.10.0+5/ios/Classes/FLTFirebasePerformancePlugin.h:4:8
+
+Lexical or Preprocessor Issue (Xcode): Include of non-modular header inside framework module 'firebase_messaging.FLTFirebaseMessagingPlugin': '/Users/apple/AndroidStudioProjects/unihub_frontend/ios/Pods/Headers/Public/Firebase/Firebase.h'
+/Users/apple/.pub-cache/hosted/pub.dev/firebase_messaging-15.1.0/ios/Classes/FLTFirebaseMessagingPlugin.h:11:8
+
+Encountered error while building for simulator.

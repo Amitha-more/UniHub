@@ -1,0 +1,1 @@
+/Users/apple/AndroidStudioProjects/unihub_frontend/build/app/intermediates/cxx/Debug/426n421a/obj/armeabi-v7a
